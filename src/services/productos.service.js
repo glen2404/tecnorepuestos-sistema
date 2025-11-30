@@ -1,0 +1,1 @@
+exports.crear=async(data)=>({id:1,...data});
